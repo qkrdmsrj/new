@@ -1,5 +1,6 @@
 from app.greeting import greet
 
+
 def test_greeting_not_empty():
     assert greet() != ""
 
